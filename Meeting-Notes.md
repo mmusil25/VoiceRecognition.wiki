@@ -1,0 +1,19 @@
+October 10th, 2018
+===================
+* Finishing R&D process; begin system design
+* Gant Chart with deadlines in OneNote tenative
+* Voice vs Sound input?
+ 	○ What can convert (analog) to something the processor can read (digital)?
+ 	○ muSpeech Library 
+	
+HOMEWORK: 
+* ALL: Learn GitHub workflow.
+* AMANDA & SAM: learn/understand muSpeech.
+* MARK & RAWAN: find blackbox hardware stuff.
+
+October 4th, 2018
+=====================
+
+* Pre-prototype prototype: using Arduino, piezo-electric, and voice recognition software (muSpeech Library).
+* Mark + Sam will work on hardware.
+* Rawan and Amanda will work on getting the code together.
