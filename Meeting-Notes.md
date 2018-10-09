@@ -17,3 +17,8 @@ October 4th, 2018
 * Pre-prototype prototype: using Arduino, piezo-electric, and voice recognition software (muSpeech Library).
 * Mark + Sam will work on hardware.
 * Rawan and Amanda will work on getting the code together.
+
+October 9th, 2018
+=================
+ * Amanda + Rawan looking into incorporating uSpeech library into code.
+ * Andrew gave us the go-ahead to do the ATMEGA 32u from Adafruit.
