@@ -24,6 +24,9 @@ October 9th, 2018
  * Andrew gave us the go-ahead to do the ATMEGA 32u from Adafruit.
  * Two crappy projects: ocarina & theremin light lock.
  * </b> HARDWARE: need to seek out the following components:
-</tab> * microphone
-</tab> * op-amp (with recommended Vcc ~3.3V)
-</tab> * Transistors (probably a few 2N3904 + 2N3906). Total number depends upon complexity of amplifier.
+1. microphone
+2. Op-amp (with recommended Vcc ~3.3V)
+3. Transistors maybe (probably a few 2N3904 + 2N3906). Total number depends upon complexity of amplifier.
+
+## HOMEWORK: 
+ *
