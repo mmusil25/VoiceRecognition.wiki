@@ -1,4 +1,7 @@
-October 9th, 2018
-===============
 
+===============
+## October 9th, 2018:
 Checked BOM; per Mark's Logbook, was unable to find SJ1. Downloaded board schematic into EagleCAD and determined that SJ1 is a [solder jumper.](https://learn.sparkfun.com/tutorials/how-to-work-w-jumper-pads-and-pcb-traces/all) For this specific board, the solder jumper was built in in case the user wanted to [power the board using a different voltage source.](https://learn.adafruit.com/atmega32u4-breakout/design) I personally see no need to incorporate the solder jumper into our design.
+
+## October 9th, 2018 (con'td):
+May have found an op-amp suited for our needs [here (LM386N).](https://www.mouser.com/ProductDetail/?qs=QbsRYf82W3HTOHnLnBQd7A%3d%3d) Will add to BOM. 
