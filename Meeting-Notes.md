@@ -28,5 +28,13 @@ October 9th, 2018
 2. Op-amp (with recommended Vcc ~3.3V)
 3. Transistors maybe (probably a few 2N3904 + 2N3906). Total number depends upon complexity of amplifier.
 
-## HOMEWORK: 
- *
+October 11th, 2018
+=================
+* Decided on workflow: will set up Google Docs shared drive.
+<br/> <p/> * One person will be responsible for the initial creation of the doc. All others will review and put their edits in.
+<br/></p> * Once all edits have been put in, each person will review and sign off on the document.
+* Rawan and Amanda built a "pre-prototype prototype" to test microphone -> arduino connection.
+* Mark and Sam built a rough diagram of the prototype.
+<br/><p/> Prototype will include debuggging LEDs (red, yellow, and green).
+* Sam will start on 
+<br/> 
