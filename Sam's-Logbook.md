@@ -8,3 +8,7 @@ May have found an op-amp suited for our needs [here (LM386N).](https://www.mouse
 Prototype = through-hole (LM386N)
 <br/>Actual product = surface mount (LM386M-1/NOPB)
 <br/>(always get NOPB; eco friendly)
+<br/> Will need to order from Mouser:
+* Adafruit board:  485-3677 (x2)
+* LM386N through hole op-amp: (x4)
+* ***** Additional components (capacitors, etc.) can be purchased from the EPL.
