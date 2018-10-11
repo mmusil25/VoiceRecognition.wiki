@@ -5,5 +5,5 @@ Checked BOM; per Mark's Logbook, was unable to find SJ1. Downloaded board schema
 May have found an op-amp suited for our needs [here (LM386N).](https://www.mouser.com/ProductDetail/?qs=QbsRYf82W3HTOHnLnBQd7A%3d%3d) Will add to BOM. 
 
 ## October 11th, 2018
-Prototype = through-hole
+Prototype = through-hole <br/>
 Actual product = surface mount
