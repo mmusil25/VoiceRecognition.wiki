@@ -34,6 +34,7 @@ October 11th, 2018
 <br/> <p/> * One person will be responsible for the initial creation of the doc. All others will review and put their edits in.
 <br/></p> * Once all edits have been put in, each person will review and sign off on the document.
 * Rawan and Amanda built a "pre-prototype prototype" to test microphone -> arduino connection.
+<br/><p/> * Rawan and Amanda will calibrate uSpeech, write program to turn an LED on and off on the board with microphone input, otherwise test and adjust the codebase using Arduino Uno
 * Mark and Sam built a rough diagram of the prototype.
 <br/><p/> Prototype will include debuggging LEDs (red, yellow, and green).
 * Sam will start on the design documentation on Google Docs.
