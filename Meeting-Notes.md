@@ -1,15 +1,3 @@
-October 10th, 2018
-===================
-* Finishing R&D process; begin system design
-* Gant Chart with deadlines in OneNote tenative
-* Voice vs Sound input?
- 	○ What can convert (analog) to something the processor can read (digital)?
- 	○ muSpeech Library 
-	
-HOMEWORK: 
-* ALL: Learn GitHub workflow.
-* AMANDA & SAM: learn/understand muSpeech.
-* MARK & RAWAN: find blackbox hardware stuff.
 
 October 4th, 2018
 =====================
@@ -27,6 +15,19 @@ October 9th, 2018
 1. microphone
 2. Op-amp (with recommended Vcc ~3.3V)
 3. Transistors maybe (probably a few 2N3904 + 2N3906). Total number depends upon complexity of amplifier.
+
+October 10th, 2018
+===================
+* Finishing R&D process; begin system design
+* Gant Chart with deadlines in OneNote tenative
+* Voice vs Sound input?
+ 	○ What can convert (analog) to something the processor can read (digital)?
+ 	○ muSpeech Library 
+	
+HOMEWORK: 
+* ALL: Learn GitHub workflow.
+* AMANDA & SAM: learn/understand muSpeech.
+* MARK & RAWAN: find blackbox hardware stuff.
 
 October 11th, 2018
 =================
