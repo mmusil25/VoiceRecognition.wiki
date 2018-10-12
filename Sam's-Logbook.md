@@ -19,3 +19,5 @@ https://www.adafruit.com/product/2201
 https://www.adafruit.com/product/169
 
 Both are very similar and are the same price. The 169 has a stronger torque but is larger. Depending upon how these will go in the box, size may be the deciding factor.
+
+Starting a product design specifications (PDS) document in Google Docs. 
