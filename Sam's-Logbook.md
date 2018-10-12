@@ -12,3 +12,10 @@ Prototype = through-hole (LM386N)
 * Adafruit board:  485-3677 (x2)
 * LM386N through hole op-amp: (x4)
 * ***** Additional components (capacitors, etc.) can be purchased from the EPL.
+
+## October 12th, 2018
+Mouser does not seem to carry the servo motors we need. Checking Adafruit resulted in a few good options:
+https://www.adafruit.com/product/2201
+https://www.adafruit.com/product/169
+
+Both are very similar and are the same price. The 169 has a stronger torque but is larger. Depending upon how these will go in the box, size may be the deciding factor.
