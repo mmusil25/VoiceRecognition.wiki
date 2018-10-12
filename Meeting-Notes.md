@@ -36,5 +36,4 @@ October 11th, 2018
 * Rawan and Amanda built a "pre-prototype prototype" to test microphone -> arduino connection.
 * Mark and Sam built a rough diagram of the prototype.
 <br/><p/> Prototype will include debuggging LEDs (red, yellow, and green).
-* Sam will start on 
-<br/> 
+* Sam will start on the design documentation on Google Docs.
