@@ -39,3 +39,4 @@ October 11th, 2018
 * Mark and Sam built a rough diagram of the prototype.
 <br/><p/> Prototype will include debuggging LEDs (red, yellow, and green).
 * Sam will start on the design documentation on Google Docs.
+* Sam will order parts
