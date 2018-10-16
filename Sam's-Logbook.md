@@ -21,3 +21,7 @@ https://www.adafruit.com/product/2201
 Both are very similar and are the same price. The 169 has a stronger torque but is larger. Depending upon how these will go in the box, size may be the deciding factor.
 
 Starting a product design specifications (PDS) document in Google Docs. 
+
+## October 16th, 2018
+* Added the Adafruit breakout board pin reference and the ATMega32U4 datasheet links to the hardware information portion of the Wiki.
+* Started an EAGLE CAD schem of the circuit. Will need to verify with Mark what/how he'd like to do debugging w/ the push button SW.
