@@ -11,3 +11,10 @@ ATMega32u4 16MHz needs 5v.
 USB to Serial Converter Delivers code to the ATMeg328P 
 BootLoader Wakes up the device
 ICSP Inter Circuit Serial Program (like JTAG). ATMel studio -> USB to ICSP adapter -> Program the bootloader (get this form the web). The FLASH is programmed with the bootloader. You can program the IC using processing via the ICSP header. Export the HEX file from the arduino IDE. HEX file to AVR Dude or ATMEL Studio -> program via processing. 
+
+Schematics
+
+Nodes -> Nets -> Netlist. Working voltage for a capacitor = 2 x Max voltage the cap will ever see. 
+
+V_USB = 5v +- 500mV. Dataflow Left -> Right, Power Top -> Bottom
+
