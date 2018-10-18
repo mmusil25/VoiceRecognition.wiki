@@ -5,3 +5,9 @@ Finished the bill of materials for the AtMega basic design. Design heavily inspi
 **Oct 9, 2018**
 
 ATMega32u4 16MHz needs 5v.
+
+**Oct 18 2018 **
+
+USB to Serial Converter Delivers code to the ATMeg328P 
+BootLoader Wakes up the device
+ICSP Inter Circuit Serial Program (like JTAG). ATMel studio -> USB to ICSP adapter -> Program the bootloader (get this form the web). The FLASH is programmed with the bootloader. You can program the IC using processing via the ICSP header. Export the HEX file from the arduino IDE. HEX file to AVR Dude or ATMEL Studio -> program via processing. 
