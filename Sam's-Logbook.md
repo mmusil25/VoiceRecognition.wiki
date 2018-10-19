@@ -25,3 +25,9 @@ Starting a product design specifications (PDS) document in Google Docs.
 ## October 16th, 2018
 * Added the Adafruit breakout board pin reference and the ATMega32U4 datasheet links to the hardware information portion of the Wiki.
 * Started an EAGLE CAD schem of the circuit. Will need to verify with Mark what/how he'd like to do debugging w/ the push button SW.
+
+## October 19th, 2018
+Working on build from home. Currently working on pre-op with LM386N.
+### Found a 3.5mm audio jack (microphone input to computer). 
++ White wire = Audio, stripped wire = GND
++ 
