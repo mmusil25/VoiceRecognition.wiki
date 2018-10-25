@@ -18,3 +18,8 @@ Nodes -> Nets -> Netlist. Working voltage for a capacitor = 2 x Max voltage the 
 
 V_USB = 5v +- 500mV. Dataflow Left -> Right, Power Top -> Bottom
 
+**Oct 25, 2018**
+
+Today I made the choices concerning which pins on the 32u4 will perform the core IO functionalities en lieu of the 328p. The Arduino UNO schematic diagram and the 32u4 datasheet were used to decide which pins on the 32u4 best correspond to the pins used on the 328p during prototyping. 
+
+ 
