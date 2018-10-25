@@ -30,4 +30,17 @@ Starting a product design specifications (PDS) document in Google Docs.
 Working on build from home. Currently working on pre-op with LM386N.
 ### Found a 3.5mm audio jack (microphone input to computer). 
 + White wire = Audio, stripped wire = GND
-+ 
+
+## October 25th, 2018
+Added ATMega328P datasheet link to Wiki. 
++ ATMega32U4: PF0 (ADC0) = Pin 41 <br/>
+2.2.7 Port F (PF7..PF4, PF1,PF0) <br/>
+Port F serves as analog inputs to the A/D Converter. Port F also serves as an 8-bit bi-directional I/O port,  if the A/D Converter channels are not used. Port pins can provide internal pull-up resistors (selected for each bit). The Port F output buffers have symmetrical drive characteristics with both high sink and source capability. As inputs, Port F pins that are externally pulled low will source current if the pull-up resistors are activated. 
+The Port F pins are tri-stated when a reset condition  becomes active, even if the clock is not running. 
+Bits 2 and 3 are not present on the product pinout.
+Port F also serves the functions of the JTAG interface. If the JTAG interface is enabled, the pull-up resistors on 
+pins PF7(TDI), PF5(TMS), and PF4(TCK) will be activated even if a reset occurs <br/>
++ ATMega328P: PC0 (ADC0) = Pin 23 <br/>
+ADC0/PCINT8 – Port C, Bit 0 <br/>
+PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses analog power.
+<br/>PCINT8: Pin change interrupt source 8. The PC0 pin can serve as an external interrupt source. Table 13-7 and Table 13- relate the alternate functions of port C to the overriding signals shown in Figure 13-5 on page 63
