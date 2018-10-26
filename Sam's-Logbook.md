@@ -47,3 +47,4 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 
 ### October 26th, 2018
 + Met with Mark; will be using 1206 package for all components.
++ Work from master; push all changes to master. Use personal branch for separate projects.
