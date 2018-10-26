@@ -44,3 +44,6 @@ pins PF7(TDI), PF5(TMS), and PF4(TCK) will be activated even if a reset occurs <
 ADC0/PCINT8 – Port C, Bit 0 <br/>
 PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses analog power.
 <br/>PCINT8: Pin change interrupt source 8. The PC0 pin can serve as an external interrupt source. Table 13-7 and Table 13- relate the alternate functions of port C to the overriding signals shown in Figure 13-5 on page 63
+
+### October 26th, 2018
++ Met with Mark; will be using 1206 package for all components.
