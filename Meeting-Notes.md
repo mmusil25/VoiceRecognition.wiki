@@ -40,3 +40,22 @@ October 11th, 2018
 <br/><p/> Prototype will include debuggging LEDs (red, yellow, and green).
 * Sam will start on the design documentation on Google Docs.
 * Sam will order parts
+
+October 16th, 2018
+==================
+???
+
+October 18th, 2018
+==================
+Amanda ordered breakout microphone component for Arduino to eliminate hardware problems from the troubleshooting process.
+
+October 23rd, 2018
+==================
+Group worked on first-pass schematic and PDS, EagleCAD, and hardware troubleshooting. 
+
+October 25th, 2018
+==================
+Group worked on PDS for submission over the weekend
+
+October 30th, 2018
+==================
