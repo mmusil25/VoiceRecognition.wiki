@@ -48,3 +48,9 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 ### October 26th, 2018
 + Met with Mark; will be using 1206 package for all components.
 + Work from master; push all changes to master. Use personal branch for separate projects.
+
+### November 1st, 2018
++ Added push button with 4.7kΩ pull down resistor to circuit. This will control the input to the mic so it does not activate randomly.
++ Switched out 10kΩ pot to 20kΩ pot to decrease gain. 
++ Tested; push button switch worked as desired. Potentiometer seemed to work as desired. Hooked up output (from pot) to oscilloscope; information was picked up, so prototype seems to be in working order.
++ Will convene with group later this afternoon if I don't fall asleep standing first; next step is to determine if µSpeech can be calibrated correctly with prototype circuit.
