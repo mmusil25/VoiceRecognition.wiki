@@ -57,24 +57,24 @@ The sketch to debug the software stands apart from the calibration itself; the d
 We calibrated the volume, and the sounds 'e', 'sh' and 'a', though 'a' always outputs as the phoneme 'o'. 
 Progress made everyone feel better. The team is having a 12-5 work session in the lounge this Saturday.
 
-`Phoneme      |   Literal       `
-`--------------------------------------------------------------------`
-`e            | The e sound. // Works`
-`--------------------------------------------------------------------   `
-`h            | The `/sh/` sound. It can also be raised by  // Works`
-             `| `ch`, `j` and `z``
-`--------------------------------------------------------------------`
-`v            | The `v` sound, occasionally triggered by  , 'z' // Does not work, indistinct from 'a'/o`
-             `| (may need to be fixed)`
-`--------------------------------------------------------------------`
-`f            | The `f` sound. // Works for 'f', but when it's enabled, other things start looking like 'f'. `
-`--------------------------------------------------------------------`
-`s            | The 's' sound. // Works`
-`--------------------------------------------------------------------`
-`o            | 'a','o','i','r','l','m','n' and 'u' sounds.  // Needs investigating`
-`--------------------------------------------------------------------`
-`' '          | Too Quiet for anything // Works, shows silence when no one is talking to the microphone.`
-`--------------------------------------------------------------------`
+> Phoneme      |   Literal       
+> --------------------------------------------------------------------
+> e            | The e sound.
+> --------------------------------------------------------------------   
+> h            | The `/sh/` sound. It can also be raised by 
+>              | `ch`, `j` and `z`
+> --------------------------------------------------------------------
+> v            | The `v` sound, occasionally triggered by  , 'z'
+>              | (may need to be fixed)
+> --------------------------------------------------------------------
+> f            | The `f` sound. 
+> --------------------------------------------------------------------
+> s            | The 's' sound.
+> --------------------------------------------------------------------
+> o            | 'a','o','i','r','l','m','n' and 'u' sounds. 
+> --------------------------------------------------------------------
+> ' '          | Too Quiet for anything
+> --------------------------------------------------------------------
 
 11/3/18
 =======
