@@ -59,3 +59,8 @@ Group worked on PDS for submission over the weekend. Meeting impacted by midterm
 
 October 30th, 2018
 ==================
+
+
+November 1st, 2018
+==================
+Partially calibrated uSpeech! Refined prototype board. No need for resistor to control the input of the microphone. 'e', 's' and 'o' working; some problems with 'f', 'v' and 'sh'. 
