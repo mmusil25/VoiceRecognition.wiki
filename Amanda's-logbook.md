@@ -22,7 +22,7 @@ Brought an Arduino Uno beginner's kit with me to session to start figuring out h
 =======
 Discussed alternate projects in case this one proved too difficult for us. 
 Andrew gave us permission to use the ATMega32u. 
-Made a light theremin using a piezo and a photocell in order to get a handle on how Arduino works. It succeeded! We added a varistor to it to control the volume, since it just freaking screams.  
+Made a light theremin using a piezo and a photocell in order to get a handle on how Arduino works. It succeeded! We added a varistor to it to control the volume, since it just freaking screams.  This was mostly a confidence boosting exercise and to help the team train on Arduino's native Processing language.
 
 10/11/18
 =======
