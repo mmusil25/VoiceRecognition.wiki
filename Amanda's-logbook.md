@@ -3,18 +3,26 @@ This logbook was created in response to in-class direction on 11/1. For a bigger
 09/27/18
 ========
 First meeting in library. Team settled on a voice-activated lockbox project, and each researched examples of it independently. We found uSpeech, a speech processing system for the Arduino Uno that does not require an internet connection. Notes were collected in OneNote.
-https://arjo129.wordpress.com/experiments/%C2%B5speech/
+uSpeech: https://arjo129.wordpress.com/experiments/%C2%B5speech/ http://arjo129.github.io/uSpeech/
+Google Drive: https://drive.google.com/drive/u/1/folders/16iCZdnDwK6go_ek7EDkPeOTD77KkZgvx
 
 
 10/2/18
 =======
-Formed Discord channel for team communication, and founded wiki page. Team met and discussed projects, settling on a 
+Formed Discord channel for team communication, and founded this wiki page after concluding that OneNote sucks.
+Discord: https://discordapp.com/channels/496824230294323246/496824230294323254
 
 10/4/18
 =======
+Met in library. Use ATMEGA32u? Mark is asking Andrew's permission. Found microphone and amplifier schematic to reference for hooking a mic up to the arduino Uno for uSpeech work. We are going to use the Uno to prototype the hardware and software and then take what we have learned and make it work on a bare board. 
+https://electronics.stackexchange.com/questions/36795/using-a-microphone-with-an-arduino
+Brought an Arduino Uno beginner's kit with me to session to start figuring out how the Arduino IDE works. Bought a bare microphone from EPL.
 
 10/9/18
 =======
+Discussed alternate projects in case this one proved too difficult for us. 
+Andrew gave us permission to use the ATMega32u. 
+Made a light theremin using a piezo and a photocell in order to get a handle on how Arduino works. It succeeded! We added a varistor to it to control the volume, since it just freaking screams.  
 
 10/11/18
 =======
