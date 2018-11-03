@@ -1,3 +1,5 @@
+Sam hates D2L as much as Andrew. Here's a complete list of due dates all on one page.
+
 ### November 4th, 2018
 
 **1. Updated schematic**
