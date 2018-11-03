@@ -64,3 +64,10 @@ October 30th, 2018
 November 1st, 2018
 ==================
 Partially calibrated uSpeech! Refined prototype board. No need for resistor to control the input of the microphone. 'e', 's' and 'o' working; some problems with 'f', 'v' and 'sh'. 
+
+November 3rd, 2018
+===================
+* Continued working on calibration, finalizing schem design updates given by Andrew on 11/1. 
+* Mark is finalizing schem + BOM. Once complete, will forward onto Sam who will do the board layout.
+* Currently have a industry expert who volunteered to do the Design Review due next week. Sam has created a template for it.
+* WE DID A THING. Did and LED test; LED turns on at 'eee' sound, off at 'ssss'. 
