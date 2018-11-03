@@ -53,3 +53,6 @@ Sam hates D2L as much as Andrew. Here's a complete list of due dates all on one 
 <br>* Choose one 30 min slot for your presentation: 20 min presentation + 5 min Q&A + 5 min Q&A
 <br>* Everyone must attend one other presentation.
 <br>* Doodle poll link to sign up.
+
+### December 6th, 2018
+* PRESENTATION @ 1:30 in FAB 155.
