@@ -57,5 +57,11 @@ The sketch to debug the software stands apart from the calibration itself; the d
 We calibrated the volume, and the sounds 'e', 'sh' and 'a', though 'a' always outputs as the phoneme 'o'. 
 Progress made everyone feel better. The team is having a 12-5 work session in the lounge this Saturday.
 IMPORTANT DISCOVERY: uSpeech 4.0 is superior, but **its debug sketch DOES NOT WORK.** You have to use the debug sketch from the older edition of uSpeech.
+
+11/3/18
 =======
-Saturday team meeting
+Saturday team meeting. Met with Rawan, Mark and Sam to work on prototype code. We were able to get an LED to turn on and off by using a single phoneme (/e/ and /ss/) for each command! We were also able to make the example servo code work, but our calibration still needs some work. 
+
+11/6/18
+=======
+Tuesday team meeting. Rawan and I worked on calibrating and improving code for our servo. Team discussed designs for the box layout (where to put the hardware? how to arrange the locking mechanism? Do we need a keyword or a passphrase for it to lock, or ONLY for it to unlock?) 
