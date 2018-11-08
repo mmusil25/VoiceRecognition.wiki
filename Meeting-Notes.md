@@ -71,3 +71,10 @@ November 3rd, 2018
 * Mark is finalizing schem + BOM. Once complete, will forward onto Sam who will do the board layout.
 * Currently have a industry expert who volunteered to do the Design Review due next week. Sam has created a template for it.
 * WE DID A THING. Did and LED test; LED turns on at 'eee' sound, off at 'ssss'. 
+
+November 8th, 2018
+==========================
+* Amanda, Rawan and Sam discussed firmware code: LED lights will turn on one at a time, then all at once. 
+* Firmware for servo: servo will twitch back and fourth once 15 degrees.
+* Box inner dimension s/b at least 3" x 5" with current board dimension.
+
