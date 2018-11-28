@@ -54,3 +54,9 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 + Switched out 10kΩ pot to 20kΩ pot to decrease gain. 
 + Tested; push button switch worked as desired. Potentiometer seemed to work as desired. Hooked up output (from pot) to oscilloscope; information was picked up, so prototype seems to be in working order.
 + Will convene with group later this afternoon if I don't fall asleep standing first; next step is to determine if µSpeech can be calibrated correctly with prototype circuit.
+
+### November 28th, 2018
+======================================
+Currently testing one built board with multimeter. Chip is getting power on uVcc.
++ Checking bootloader; external clock is required for this chip (which is why one board probably didn't work when attempting to load the bootloader.
++ Other board had crystal oscillator soldered on; one leg of the solder to the crystal oscillator fell off (which may be why the other board didn't work).
