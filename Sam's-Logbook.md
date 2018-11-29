@@ -57,6 +57,8 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 
 ### November 28th, 2018
 ======================================
-Currently testing one built board with multimeter. Chip is getting power on uVcc.
-+ Checking bootloader; external clock is required for this chip (which is why one board probably didn't work when attempting to load the bootloader.
++ Currently testing one built board with multimeter. Chip is getting power on uVcc.
 + Other board had crystal oscillator soldered on; one leg of the solder to the crystal oscillator fell off (which may be why the other board didn't work).
+
++ ISSUE WITH BOOTLOADER FOUND: pin header on board was mirrored vs. AVR Dragon. Fix with jumpers.
++ Reflowed soldered µprocessor onto last board. Picked up additional solder heads to make SMT soldering easier, along with pin headers for board.
