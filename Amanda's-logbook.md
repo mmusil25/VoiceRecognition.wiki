@@ -65,3 +65,28 @@ Saturday team meeting. Met with Rawan, Mark and Sam to work on prototype code. W
 11/6/18
 =======
 Tuesday team meeting. Rawan and I worked on calibrating and improving code for our servo. Team discussed designs for the box layout (where to put the hardware? how to arrange the locking mechanism? Do we need a keyword or a passphrase for it to lock, or ONLY for it to unlock?) 
+
+11/29/18
+========
+Boards are soldered. Hardware problems abound. Got a bootloader onto boards 1 and 2 today. 
+Notes:
+
+The ISP pins were mirrored on our board. Male-to-male breakout pins taped together solved this problem. We drew a little dot on the tape to indicate the 'top' of our breakout-- when hooked up to Ethan's programmer, the dot faces the printed label on the ribbon. The bootloader file used is Caterina_Leonardo.hex. Initially I installed it using the AVR Dragon and Atmel Studio 7.0, but ran into issues when trying to upload Arduino sketches to it. Arduino wants to program over USB, and we are hooked up via ISP! The solution ended up being borrowing an AVR Pocket Programmer from Ethan Lew, installing the Zadig drivers for it, and then setting Arduino up like:
+ Tools -> Board: Arduino Leonardo 
+ Tools -> Programmer: USBTinyISP
+ File -> Preferences -> Settings: Show verbose output during: [x]compilation [x]upload
+
+Next, I installed the AVRdude package for windows 10, a command line prompt file loader.
+
+I put the .hex file in a folder and navigated to it in my command line interface, then typed:
+
+$ avrdude -c usbtiny -p m32u4 -U flash:w:Caterina-Leonardo.hex
+(-c is Controller, -p is Processor, -U is Uploader, flash is type) 
+
+When that finished, back to Arduino. I brought up a Blink sketch (and remembered to redefine the pins to match our pinouts), then Verified it. In the verbose output down below, I took note of where the blink.ino.hex file ended up, and then navigated to it there in the command line interface. 
+
+Then once there, I typed:
+avrdude -c usbtiny -p m32u4 -U flash:w:blink.ino.hex
+
+And magically, my LEDs started to blink. I saw the light, and also I saw the light-emitting-diode. I also saw the end of the project, just days away from me.
+
