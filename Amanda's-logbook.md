@@ -117,3 +117,12 @@ When I relaunched Arduino, I changed the Programmer to AVR Dragon over ISP, and 
 Then, back in Atmel Studio's Device Programmer, I pasted the location of that file in to the Device Programming - Memories - Flash (32 KB) line, and hit Program.
 
 And voila, the lights blinked.
+
+Later that day, the rest of the team joined me and we got to work trying to get more boards ready and stating to test our code out on the best-working board, Board 2. B1 had some problems that needed diagnosis, and board 4 was not yet assembled, leaving us with boards 2 and 3 to work with. The microphone daughter board fried due to miswiring it, and we had to locate another one, this time a 5-pin Adafruit microphone breakout board with built in gain control. 
+
+Sending code to our servo created strange behavior-- the servo responded, but acted as if it wasn't getting enough power somehow. It was barely responsive, and didn't seem to follow our code. After troubleshooting, we called it for the night.
+
+12/01/2018
+==========
+
+Today's task: get the servo working and get the microphone hooked up.
