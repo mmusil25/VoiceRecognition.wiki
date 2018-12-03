@@ -62,3 +62,13 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 
 + ISSUE WITH BOOTLOADER FOUND: pin header on board was mirrored vs. AVR Dragon. Fix with jumpers.
 + Reflowed soldered µprocessor onto last board. Picked up additional solder heads to make SMT soldering easier, along with pin headers for board.
+
+### December 3rd, 2018
+==========================
+<br/>HWB TESTING: 
++ BOARD #3: no continuity between SJ1 jumper pads. Soldered M-F on one pad, M-M on other pad. Connected F to M end on each wire; tested continuity between solder. Showed connection was okay.
++ BOARD #2: had solder on SJ1 pads; no connection. Soldered wires; shows continuity between solder blobs.
++ BOARD #1: no solder. Will solder wires for connection
++ BOARD #4: same as Board #1 <br/>
+
+<br/> 
