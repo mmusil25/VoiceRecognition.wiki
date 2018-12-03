@@ -71,4 +71,5 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 + BOARD #1: no solder. Will solder wires for connection
 + BOARD #4: same as Board #1 <br/>
 
-<br/> 
+<br/> OSCILLATOR:
++ From what I can tell, the oscillator is working. There is continuity between the oscillator and the processor. 
