@@ -125,4 +125,16 @@ Sending code to our servo created strange behavior-- the servo responded, but ac
 12/01/2018
 ==========
 
-Today's task: get the servo working and get the microphone hooked up.
+Today's task: get the servo working and get the microphone hooked up. The microphone was fried, and so was the servo. We connected and tested the new microphone (adafruit, 5-pin with gain control) using uSpeech's debug sketch on the arduino uno board.
+
+12/02/2018
+==========
+
+Rawan and I spent the whole day trying to get the PCB to talk to the servo. We hooked up the servo to our arduino uno and used the Sweep.ino sketch, which just swings a servo back and forth, to confirm that our servo worked-- and then detached it and connected its signal pin to an oscilloscope to read the expected output. We used that output to compare to the output of all the pins on our PCB, and found them to all be outputting a PWM waveform of 6.248 Hz-- we need an output of at least 440Hz to match what an arduino's PWM frequency output should be.
+
+We tried making our own PWM signal, and while we had some success with that on digital pin outputs, it didn't give us the ability to rotate the servo backwards or prevent it from killing itself, so that doesn't seem like a good way forward in the time remaining.
+
+To test the servo, we used the Sweep sketch (modified each time to set the correct pin value in myservo.attach(pin);). It is already loaded on to the Arduino Uno. To test output on to the oscilloscope, we used manual_pwm.ino. We looked into digitalWrite() and analogWrite() code in Arduino to do manual PWM. 
+
+We also discovered that servos do NOT use PWM, exactly-- they rely not on frequency, but on the space between pulses. Understanding this will be key to making manual adjustments. 
+
