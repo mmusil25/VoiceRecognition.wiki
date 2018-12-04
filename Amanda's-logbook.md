@@ -138,3 +138,14 @@ To test the servo, we used the Sweep sketch (modified each time to set the corre
 
 We also discovered that servos do NOT use PWM, exactly-- they rely not on frequency, but on the space between pulses. Understanding this will be key to making manual adjustments. 
 
+12/03/18
+========
+
+When programming the board in Atmel Studio 7.0 Device Programmer, if you go to the Fuses page and unset the CLKDIV8, the servo works!!! But then I couldn't reprogram the Board 3. It only runs servo_sweep.ino now, happily doing the servo hula, which is not useful.
+
+12/04/18
+========
+
+We hooked up a good board, Board 2, to the AVR Dragon and read in its device data, then hotswapped in Board 3 and reprogrammed its fuses to the default settings, which we screencapped. Now Board 3 is programmable again and we are moving on.
+
+We decided to move on the solenoid solution anyway, even though we fixed the servo problem, because a lateral-movement solenoid is a more sensible way of implementing a lock. 
