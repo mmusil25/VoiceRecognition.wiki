@@ -73,3 +73,9 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 
 <br/> OSCILLATOR:
 + From what I can tell, the oscillator is working. There is continuity between the oscillator and the processor. 
+
+
+### December 4th, 2018
+===================================
++ Board #3 can no longer be written to for some reason (suspect fuses). Attempting to write to Board #2.
++ Got Board #2 set up in AtmelStudio then "hotswapped" Board #3 in. Was able to erase device! Yay!
