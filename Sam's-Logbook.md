@@ -15,8 +15,8 @@ Prototype = through-hole (LM386N)
 
 ## October 12th, 2018
 Mouser does not seem to carry the servo motors we need. Checking Adafruit resulted in a few good options:
-https://www.adafruit.com/product/2201
-<br/>https://www.adafruit.com/product/169
++ https://www.adafruit.com/product/2201
++ https://www.adafruit.com/product/169
 
 Both are very similar and are the same price. The 169 has a stronger torque but is larger. Depending upon how these will go in the box, size may be the deciding factor.
 
@@ -56,7 +56,6 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 + Will convene with group later this afternoon if I don't fall asleep standing first; next step is to determine if µSpeech can be calibrated correctly with prototype circuit.
 
 ### November 28th, 2018
-======================================
 + Currently testing one built board with multimeter. Chip is getting power on uVcc.
 + Other board had crystal oscillator soldered on; one leg of the solder to the crystal oscillator fell off (which may be why the other board didn't work).
 
@@ -64,23 +63,18 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 + Reflowed soldered µprocessor onto last board. Picked up additional solder heads to make SMT soldering easier, along with pin headers for board.
 
 ### December 3rd, 2018
-==========================
 <br/>HWB TESTING: 
 + BOARD #3: no continuity between SJ1 jumper pads. Soldered M-F on one pad, M-M on other pad. Connected F to M end on each wire; tested continuity between solder. Showed connection was okay.
 + BOARD #2: had solder on SJ1 pads; no connection. Soldered wires; shows continuity between solder blobs.
 + BOARD #1: no solder. Will solder wires for connection
 + BOARD #4: same as Board #1 <br/>
-
 <br/> OSCILLATOR:
 + From what I can tell, the oscillator is working. There is continuity between the oscillator and the processor. 
 
-
 ### December 4th, 2018
-===================================
 + Board #3 can no longer be written to for some reason (suspect fuses). Attempting to write to Board #2.
 + Got Board #2 set up in AtmelStudio then "hotswapped" Board #3 in. Was able to erase device! Yay!
 
 ### December 5th, 2018
-===================================
 + One board is working. Final product is housed and ready to go for presentation.
 + Decided to continue torturing myself and to get the two other boards w/o bootloaders bootloaded.
