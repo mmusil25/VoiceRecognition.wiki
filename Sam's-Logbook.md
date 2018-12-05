@@ -79,3 +79,8 @@ PC0 can also be used as ADC input channel 0. Note that ADC input channel 0 uses 
 ===================================
 + Board #3 can no longer be written to for some reason (suspect fuses). Attempting to write to Board #2.
 + Got Board #2 set up in AtmelStudio then "hotswapped" Board #3 in. Was able to erase device! Yay!
+
+### December 5th, 2018
+===================================
++ One board is working. Final product is housed and ready to go for presentation.
++ Decided to continue torturing myself and to get the two other boards w/o bootloaders bootloaded.
