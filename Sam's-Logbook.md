@@ -76,7 +76,8 @@ HWB TESTING:
 + BOARD #2: had solder on SJ1 pads; no connection. Soldered wires; shows continuity between solder blobs.
 + BOARD #1: no solder. Will solder wires for connection
 + BOARD #4: same as Board #1 <br/>
-<br/>OSCILLATOR:
+
+OSCILLATOR:
 + From what I can tell, the oscillator is working. There is continuity between the oscillator and the processor. 
 + Oscillator issue discovered: Atmel ships their processors with CLKDIV8 activated. We unchecked the box and now we get signal.
 
